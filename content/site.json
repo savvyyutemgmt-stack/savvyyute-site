@@ -6,10 +6,10 @@
       "text": "#f4f4f2",
       "accent": "#ff3b1f",
       "workStart": "#ff3b1f",
-      "workMiddle": "#ff8a3d",
-      "workEnd": "#f2c7a8",
+      "workMiddle": "#f5f5f4",
+      "workEnd": "#f9f7f7",
       "workText": "#0e0e0e",
-      "contactBackground": "#c9b4ff",
+      "contactBackground": "#fdfafa",
       "contactText": "#0e0e0e"
     },
     "fonts": {
@@ -24,24 +24,16 @@
   "header": {
     "nav": [
       {
-        "label": "Artist services",
+        "label": "Services",
         "target": "services"
-      },
-      {
-        "label": "Label services",
-        "target": "services"
-      },
-      {
-        "label": "Brand partnerships",
-        "target": "services"
-      },
-      {
-        "label": "Hip Hop Cabin",
-        "target": "ventures"
       },
       {
         "label": "Work",
         "target": "work"
+      },
+      {
+        "label": "Hip-Hop Cabin",
+        "target": "ventures"
       },
       {
         "label": "Contact",
@@ -51,9 +43,9 @@
   },
   "hero": {
     "image": "",
-    "headline": "Artist management, Lagos to Accra",
-    "intro": "We manage artists and run releases for artists, labels and brands, from the paperwork to the playlists. Through Hip Hop Cabin, we cover the culture too.",
-    "showRoute": true,
+    "headline": "A 360 creative company",
+    "intro": "We build and run music careers end to end: A&R, artist development, content, distribution, publishing administration and release campaigns. Take the full 360 or a single service. Either way, you keep full ownership of your music. Based in Lagos and Accra, we work with artists, labels and brands across Africa and the African diaspora.",
+    "showRoute": false,
     "route": {
       "start": "LAGOS",
       "end": "ACCRA",
@@ -86,163 +78,210 @@
     "title": "Services",
     "items": [
       {
-        "title": "Artist management",
-        "who": "Artists, Labels",
-        "text": "Career direction, team building and day-to-day decisions. We work with signed and independent acts, often on short-term deals built around one release or project."
-      },
-      {
         "title": "A&R",
         "who": "Artists, Labels",
         "text": "Sound direction, collaborators and song selection, so every release is the right one."
       },
       {
-        "title": "Distribution and publishing admin",
+        "title": "Artist management",
         "who": "Artists, Labels",
-        "text": "Delivery, metadata and PRO registration handled properly, so royalties reach the people who earned them."
+        "text": "Career direction, team building and day-to-day decisions, for signed and independent acts."
       },
       {
-        "title": "Release paperwork",
-        "who": "Artists, Labels",
-        "text": "Split sheets, producer agreements and featured-artist agreements, cleared before release day."
-      },
-      {
-        "title": "Rollout, PR and marketing",
+        "title": "Content production",
         "who": "Artists, Labels, Brands",
-        "text": "DSP and editorial pitching, press releases, paid social and listening sessions across Nigeria and Ghana."
+        "text": "Photo, video and social content for releases and campaigns, from the plan to the final edit."
+      },
+      {
+        "title": "Distribution",
+        "who": "Artists, Labels",
+        "text": "Delivery to the major stores with clean metadata, so releases go out right the first time."
+      },
+      {
+        "title": "Publishing administration",
+        "who": "Artists, Labels",
+        "text": "PRO registration and royalty collection, so writers and producers get paid what they earned."
+      },
+      {
+        "title": "Release management",
+        "who": "Artists, Labels",
+        "text": "Split sheets and agreements cleared, DSP and editorial pitching, and a plan for release day."
+      },
+      {
+        "title": "PR and marketing",
+        "who": "Artists, Labels, Brands",
+        "text": "Press, paid social and listening sessions. Backed by Hip-Hop Cabin, our own media brand, and long-standing relationships with many of the industry's leading music blogs and social platforms, so campaigns reach the right audience fast."
       },
       {
         "title": "Events and brand partnerships",
-        "who": "Brands",
-        "text": "Event project management in Lagos and Accra, from planning and ticketing to the night itself, and artist partnerships for brands that want the right voice."
+        "who": "Artists, Labels, Brands",
+        "text": "Project management for concerts, listening sessions and activations in Lagos and Accra, from planning, budgeting and ticketing to the night itself. For brands, we match the right artists to the campaign and run the partnership end to end."
       }
     ]
   },
   "work": {
     "show": true,
-    "title": "Work",
+    "title": "Selected work",
     "cards": [
       {
-        "name": "Tribe Boyz",
-        "kind": "Management client",
-        "points": [
-          "Co-signs from MI Abaga and Odumodublvck",
-          "Debut EP in the top 100 of Apple Music Nigeria's hip-hop chart",
-          "Debut Lagos show, 200+ in attendance"
-        ],
-        "image": ""
-      },
-      {
         "name": "Napoleon TBFI",
-        "kind": "Management client",
-        "points": [
-          "\"BURTI RIDDIM (Rager 77)\" on Alté Cruise and Naija Bars",
-          "Take Risk and Prosper rollout, listening session at Oblivion",
-          "Double XP!, November 2026"
-        ],
-        "image": ""
+        "kind": "360 management client",
+        "image": "",
+        "projects": "Managed from debut. Catalogue includes Double XP! (with Zen Univrse) and Take Risk and Prosper.",
+        "did": "Artist development, A&R, Artist management, Release management, Marketing, Distribution, Playlist pitching, Publishing administration",
+        "results": [
+          "Editorial support on Apple Music, Spotify and Audiomack: 10+ playlists, including New Music Friday (Apple Music and Spotify)"
+        ]
       },
       {
-        "name": "Maxijonez",
-        "kind": "Management client",
-        "points": [
-          "Featured on \"2 Much Band$$$\" with Napoleon TBFI",
-          "Artist management and release support"
-        ],
-        "image": ""
+        "name": "Tribe Boyz",
+        "kind": "360 management client",
+        "image": "",
+        "projects": "Managed since 2021, across group and solo releases and live shows.",
+        "did": "Artist development, A&R, Artist management, Release management, Playlist pitching, Event management",
+        "results": [
+          "Release management across 30+ singles and projects",
+          "Editorial support on Apple Music and Audiomack",
+          "Debut EP charted in the Apple Music Nigeria Hip-Hop Top 100",
+          "Debut Lagos headline show, 200+ attendance"
+        ]
       },
       {
-        "name": "Hip Hop Cabin Sessions",
+        "name": "Jeriq",
+        "kind": "Media client, through Hip-Hop Cabin",
+        "image": "",
+        "projects": "HOOD BOY DREAMS 2 (EP, 2026)",
+        "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram",
+        "results": [
+          "Planned and ran an amplification campaign for HOOD BOY DREAMS 2, building online conversation around Jeriq and the EP"
+        ]
+      },
+      {
+        "name": "Shallipopi",
+        "kind": "Media client, through Hip-Hop Cabin",
+        "image": "",
+        "projects": "AURACLE (album, 2025) and ‘Na So’ (single), Plutomania Records",
+        "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram",
+        "results": [
+          "Planned and ran an amplification campaign for ‘Na So’, building online conversation around Shallipopi and the single"
+        ]
+      },
+      {
+        "name": "Hip-Hop Cabin Sessions",
         "kind": "Media, our own",
-        "points": [
-          "Performance series filmed between Lagos and Accra",
-          "Opened with Napoleon TBFI"
-        ],
-        "image": ""
+        "image": "",
+        "projects": "Performance series filmed between Lagos and Accra",
+        "did": "Content production",
+        "results": []
       }
     ],
     "stats": [
       {
-        "value": "2021",
-        "label": "Working with artists since"
+        "label": "Working with artists since",
+        "value": "2021"
       },
       {
-        "value": "10+",
-        "label": "Artists worked with"
+        "label": "Artists worked with",
+        "value": "50+"
       },
       {
-        "value": "20+",
-        "label": "Editorial playlist placements on Apple Music, Spotify and Audiomack"
+        "label": "Editorial playlist placements on Apple Music, Spotify and Audiomack",
+        "value": "20+"
       }
     ],
-    "projectTitle": "Project work with",
-    "projectArtists": [
-      "AJ Rock",
-      "Vohox",
-      "King Vin"
-    ],
-    "eventsTitle": "Events we've run",
+    "projectTitle": "",
+    "projectArtists": [],
+    "eventsTitle": "Events we've worked on",
     "events": [
-      "Vobe Yard",
-      "Nothing Bad Happens on a Friday",
-      "An Evening with Tribe Boyz, with Green Camp"
-    ]
+      "Manifest's Manifestivities 2023 and 2024 (Media partner, through Hip-Hop Cabin)",
+      "Make Music Lagos 2025 and 2026 (Media partner, through Hip-Hop Cabin)",
+      "An Evening with Tribe Boyz, with Green Camp (Project management)",
+      "Take Risk and Prosper listening session (Organiser)",
+      "Vobe Yard (Ticketing)",
+      "Nothing Bad Happens on a Friday (Media partner)",
+      "DJ Orxty Live in Accra (Media partner)"
+    ],
+    "intro": "A few highlights. We run the full 360 for our management clients, and work with many more artists, labels and brands project by project."
   },
   "ventures": {
     "show": true,
     "items": [
       {
-        "name": "Hip Hop Cabin",
-        "tag": "Our media arm",
+        "name": "Hip-Hop Cabin",
+        "tag": "Media and editorial platform",
         "image": "",
-        "about": "Founded in 2021. Hip Hop Cabin documents African hip-hop with intentional reporting and puts new voices in front of the people who should hear them.",
-        "partnersTitle": "Media partner for",
+        "about": "Hip-Hop Cabin is an African hip-hop media platform, founded in 2021 and operating between Lagos and Accra. We cover new releases, artists and the wider culture through editorial, social and video content, including Hip-Hop Cabin Sessions, our live performance series. For festivals, tours, labels and artists, we deliver official media partnerships, on-site event coverage and paid release promotion across our X and Instagram.",
+        "partnersTitle": "Official media partner for",
         "partners": [
           {
-            "name": "Nasty C, Ivyson Tour Lagos",
-            "when": "2025"
-          },
-          {
-            "name": "Blackstar Line Fest, Chance the Rapper",
-            "when": "2022"
-          },
-          {
-            "name": "Odumodublvck, The Greatest School Tour",
-            "when": "Lagos"
-          },
-          {
             "name": "Manifest's Manifestivities",
-            "when": "Two years"
+            "when": "2023 and 2024 · Accra"
           },
           {
-            "name": "Make Music Lagos, editorial partner",
-            "when": "2026"
+            "name": "Make Music Lagos",
+            "when": "2025 and 2026 · Lagos"
+          },
+          {
+            "name": "Black Star Line Festival (Chance the Rapper and Vic Mensa)",
+            "when": "2023 · Accra"
           },
           {
             "name": "Galaxy Music Awards",
-            "when": "2026"
+            "when": "2026 · Lagos"
+          },
+          {
+            "name": "Palmwine Music Festival",
+            "when": "2024 · Accra"
+          },
+          {
+            "name": "Nasty C, Ivyson Tour",
+            "when": "2025 · Lagos"
+          },
+          {
+            "name": "ONErpm, release coverage",
+            "when": "Ongoing"
           }
         ],
-        "link": ""
+        "link": "",
+        "socials": [
+          {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/hiphopcabin"
+          },
+          {
+            "platform": "X",
+            "url": "https://x.com/hiphopcabin"
+          }
+        ]
       }
     ]
-  },
-  "partners": {
-    "show": true,
-    "title": "Partner label",
-    "highlight": "Tribe Boyz Entertainment",
-    "text": "Tribe Boyz Entertainment is the Lagos hip-hop label that houses Tribe Boyz, Napoleon TBFI and Maxijonez. It's a separate business. Savvy Yute partners with it on artist management and releases."
   },
   "contact": {
     "show": true,
     "email": "savvyyutemgmt@gmail.com",
     "note": "Packages are tailored to each project. Start with an inquiry.",
-    "locations": "Lagos, Nigeria · Accra, Ghana"
+    "locations": "Lagos, Nigeria · Accra, Ghana",
+    "phone": "",
+    "whatsapp": "",
+    "socials": []
   },
   "seo": {
-    "title": "Savvy Yute Management | Artist Management, Lagos and Accra",
-    "description": "Savvy Yute Management is an artist management and music services company working between Lagos and Accra: A&R, distribution, publishing admin, release paperwork, rollout and PR for artists, labels and brands.",
-    "keywords": "artist management Lagos, artist management Accra, music distribution Nigeria, music PR Ghana, split sheets, release rollout, Hip Hop Cabin",
+    "title": "Savvy Yute | 360 Creative Company, Lagos and Accra",
+    "description": "Savvy Yute is a 360 creative company based in Lagos and Accra, serving Africa and the African diaspora: A&R, artist management, content production, distribution, publishing administration, release management, PR and marketing for artists, labels and brands.",
+    "keywords": "360 creative company, artist management Lagos, artist management Accra, music distribution Nigeria, publishing administration, content production, music PR Ghana, release rollout, Hip-Hop Cabin",
     "shareImage": "",
     "favicon": ""
+  },
+  "releases": {
+    "show": true,
+    "title": "Releases",
+    "intro": "",
+    "items": []
+  },
+  "roster": {
+    "show": true,
+    "title": "Roster",
+    "intro": "",
+    "items": []
   }
 }
