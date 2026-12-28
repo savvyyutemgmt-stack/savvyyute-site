@@ -126,8 +126,38 @@ body[data-view=work] .card .res{grid-area:res;margin:0;padding:0;border:0}
 .partner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;border-top:1px solid var(--line);padding-top:28px;margin-top:clamp(40px,5vw,64px)}
 .partner p{color:var(--soft2);margin:0}
 .ask{background:var(--ask);color:var(--askink)}
-.ask small{display:block;font-size:13px;margin-bottom:14px}
-.sent{font-family:var(--hd),Impact,sans-serif;font-size:calc(clamp(30px,4.4vw,58px)*var(--hs));line-height:1.25;text-transform:var(--hcase)}
+.sr{position:absolute;left:-9999px}
+#inq{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:clamp(56px,8vw,120px);align-items:start}
+.askhead,.picks,.asksay{grid-column:1}
+.askhead h2{font-size:calc(clamp(40px,5.4vw,76px)*var(--hs));max-width:13ch}
+.askhead p{margin:18px 0 0;font-size:clamp(17px,1.6vw,20px);line-height:1.45;max-width:42ch}
+.picks{border:0;margin:32px 0 0;padding:0;min-width:0}
+.picks legend{padding:0;font-weight:700;margin-bottom:12px}
+#picks{display:flex;flex-wrap:wrap;gap:8px}
+#picks label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--askink);border-radius:999px;font-size:15px;font-weight:600;cursor:pointer}
+#picks input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+#picks label:hover{background:color-mix(in srgb,var(--askink) 8%,transparent)}
+#picks label:has(:checked){background:var(--askink);color:var(--ask)}
+#picks label:has(:focus-visible){outline:3px solid var(--red);outline-offset:3px}
+.asksay{margin-top:36px}
+.sleevebox{grid-column:2;grid-row:1/span 3;position:sticky;top:96px;margin-right:16%}
+.sleeve{position:relative;aspect-ratio:1;background:var(--red);color:var(--askink);padding:clamp(18px,2vw,26px);display:flex;flex-direction:column;border-radius:3px}
+.disc{position:absolute;inset:3% auto 3% 0;aspect-ratio:1;border-radius:50%;transform:translateX(calc(14% + var(--out,0)*1.4%));transition:transform .5s cubic-bezier(.2,.8,.2,1);background:radial-gradient(circle,var(--ask) 0 2.5%,var(--red) 2.6% 17%,transparent 17.2%),repeating-radial-gradient(circle,#151515 0 3px,#2a2a2a 3px 4px)}
+.sl-top{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:700}
+.sl-title{font-family:var(--hd),Impact,sans-serif;font-weight:var(--hw);text-transform:var(--hcase);font-size:clamp(34px,4.2vw,60px);line-height:1.04;margin:auto 0 16px;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.sl-title.long{font-size:clamp(24px,2.7vw,38px)}
+.sl-list{list-style:none;margin:0;padding:10px 0 0;border-top:2px solid var(--askink);font-size:13px;font-weight:600;line-height:1.5;min-height:32px}
+.sl-list li{display:flex;gap:12px}
+.sl-list li span{min-width:1.4em;font-variant-numeric:tabular-nums}
+.copymsg{font:600 15px var(--bd),sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--askink);background:transparent;color:var(--askink);cursor:pointer}
+.copymsg:hover{background:var(--askink);color:var(--ask)}
+@media(max-width:900px){#inq{grid-template-columns:minmax(0,1fr)}.sleevebox{grid-column:1;grid-row:auto;position:relative;top:0;width:min(78%,360px);margin:32px 0 0}.sl-title{font-size:44px}.sl-title.long{font-size:28px}}
+@media(prefers-reduced-motion:reduce){.disc{transition:none}}
+body[data-view=home] .cards{grid-template-rows:repeat(3,auto)}
+body[data-view=home] .card{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start;align-items:start}
+body[data-view=home] .card .kind{margin:0;padding-bottom:36px}
+body[data-view=home] .card .proj{margin-bottom:16px}
+.sent{font-family:var(--hd),Impact,sans-serif;font-size:calc(clamp(28px,3.3vw,44px)*var(--hs));line-height:1.35;text-transform:var(--hcase)}
 .sent select,.sent input{font:inherit;text-transform:none;font-family:var(--bd),sans-serif;font-weight:600;font-size:.62em;background:transparent;color:var(--askink);border:0;border-bottom:2px solid var(--askink);padding:2px 4px;vertical-align:baseline;min-height:44px;border-radius:0}
 .sent select{width:6.4em}
 .sent #f-what{width:min(100%,13em)}
@@ -243,14 +273,25 @@ nav ul a[aria-current=page]{color:var(--ink);text-decoration:underline;text-deco
 
 <section class="band ask" id="contact">
   <div class="wrap">
-    <small id="c-note">Packages are tailored to each project. Start with an inquiry.</small>
-    <form id="inq" class="sent" novalidate>
-      I'm <label class="sr" for="f-type" style="position:absolute;left:-9999px">I am a</label><select id="f-type"><option>an artist</option><option>a label</option><option>a brand</option><option>other</option></select>
-      working on <label for="f-what" style="position:absolute;left:-9999px">What you're working on</label><input id="f-what" placeholder="a single, an EP, a campaign" required>.
-      Reach me at <label for="f-email" style="position:absolute;left:-9999px">Your email</label><input id="f-email" type="email" placeholder="your email" autocomplete="email" required>
-      <button class="go" type="submit" aria-label="Write my email"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 13h19M15 6l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    <form id="inq" novalidate>
+      <div class="askhead"><h2 id="c-head">Packages are tailored to each project.</h2><p id="c-note">Start with an inquiry: pick what you need and we'll build around it.</p></div>
+      <fieldset class="picks"><legend>What do you need?</legend><div id="picks"></div></fieldset>
+      <div class="sleevebox" aria-hidden="true"><div class="disc" id="disc"></div><div class="sleeve">
+        <div class="sl-top"><span>Savvy Yute</span><span id="sl-who">For an artist</span></div>
+        <div class="sl-title" id="sl-title">Your project</div>
+        <ol class="sl-list" id="sl-list"></ol>
+      </div></div>
+      <div class="asksay">
+        <div class="sent">
+        I'm <label class="sr" for="f-type">I am a</label><select id="f-type"><option>an artist</option><option>a label</option><option>a brand</option><option>other</option></select>
+        working on <label class="sr" for="f-what">What you're working on</label><input id="f-what" placeholder="a single, an EP, a campaign" maxlength="80" required>.
+        Reach me at <label class="sr" for="f-email">Your email</label><input id="f-email" type="email" placeholder="your email" autocomplete="email" required>
+        <button class="go" type="submit" aria-label="Write my email"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 13h19M15 6l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+        </div>
+        <p class="status" id="formStatus" aria-live="polite"></p>
+        <button class="copymsg" id="copymsg" type="button" hidden>Copy my message</button>
+      </div>
     </form>
-    <p class="status" id="formStatus" aria-live="polite"></p>
   </div>
 </section>
 </main>
@@ -276,16 +317,36 @@ nav ul a[aria-current=page]{color:var(--ink);text-decoration:underline;text-deco
 
 
 
-const f=document.getElementById('inq'),fs=document.getElementById('formStatus');
+const f=document.getElementById('inq'),fs=document.getElementById('formStatus'),byId=x=>document.getElementById(x),picked=new Set();
+let lastMsg='';
+function drawPicks(){
+  byId('picks').replaceChildren(...C.services.map(x=>{const l=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.value=x.title;i.checked=picked.has(x.title);l.append(i,x.title);return l}));
+  drawSleeve();
+}
+function chosen(){return C.services.map(x=>x.title).filter(t=>picked.has(t))}
+function drawSleeve(){
+  const w=byId('f-what').value.trim(),t=byId('f-type').value,c=chosen(),h=byId('sl-title');
+  h.textContent=w||'Your project';h.classList.toggle('long',w.length>16||c.length>5);
+  byId('sl-who').textContent=t==='other'?'Lagos · Accra':'For '+t;
+  byId('sl-list').replaceChildren(...c.map((x,i)=>{const l=document.createElement('li'),n=document.createElement('span');n.textContent=i+1;l.append(n,x);return l}));
+  byId('disc').style.setProperty('--out',c.length);
+}
+byId('picks').addEventListener('change',e=>{e.target.checked?picked.add(e.target.value):picked.delete(e.target.value);drawSleeve()});
+byId('f-what').addEventListener('input',drawSleeve);byId('f-type').addEventListener('change',drawSleeve);
 f.addEventListener('submit',e=>{
   e.preventDefault();
-  const t=document.getElementById('f-type').value,w=document.getElementById('f-what').value.trim(),em=document.getElementById('f-email').value.trim();
-  if(!w||!em){fs.textContent='Fill in what you are working on and your email first.';return}
-  const sub=encodeURIComponent(`Inquiry: ${t}, ${w}`);
-  const body=encodeURIComponent(`Hi Savvy Yute,\n\nI'm ${t} working on ${w}.\n\nReach me at ${em}.`);
-  window.location.href=`mailto:${C.contact.email}?subject=${sub}&body=${body}`;
-  fs.textContent=`Your email app should open with this message. If it doesn't, write to ${C.contact.email}.`;
+  const t=byId('f-type').value,w=byId('f-what').value.trim(),em=byId('f-email'),c=chosen();
+  byId('copymsg').hidden=true;
+  if(!w){fs.textContent='Tell us what you are working on first.';byId('f-what').focus();return}
+  if(!em.value.trim()||!em.checkValidity()){fs.textContent='Add an email address we can reply to.';em.focus();return}
+  const who=t==='other'?'':`I'm ${t} `;
+  lastMsg=`Hi Savvy Yute,\n\n${who?who+'working on':"I'm working on"} ${w}.${c.length?`\n\nWhat I need:\n${c.map(x=>'- '+x).join('\n')}`:''}\n\nReach me at ${em.value.trim()}.`;
+  const sub=encodeURIComponent(`Inquiry: ${t==='other'?'':t+', '}${w}`);
+  window.location.href=`mailto:${C.contact.email}?subject=${sub}&body=${encodeURIComponent(lastMsg)}`;
+  fs.textContent=`Your email app should open with this message. Press send there to reach us. If nothing opens, copy it and email ${C.contact.email}.`;
+  byId('copymsg').hidden=false;byId('copymsg').textContent='Copy my message';
 });
+byId('copymsg').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(lastMsg);byId('copymsg').textContent='Copied'}catch(e){fs.textContent=`Copying is blocked in this browser. Email us at ${C.contact.email}.`}});
 
 const DEFAULT={
   seo:{shareImage:"",favicon:"",title:"",description:"",keywords:""},
@@ -300,7 +361,7 @@ const DEFAULT={
 
   releases:{title:"Releases",intro:"",items:[]},
   roster:{title:"Roster",intro:"",items:[]},
-  contact:{phone:"",whatsapp:"",socials:[],email:"savvyyutemgmt@gmail.com",note:"Packages are tailored to each project. Start with an inquiry.",locations:"Lagos, Nigeria · Accra, Ghana"},
+  contact:{phone:"",whatsapp:"",socials:[],email:"savvyyutemgmt@gmail.com",note:"Packages are tailored to each project. Start with an inquiry: pick what you need and we'll build around it.",locations:"Lagos, Nigeria · Accra, Ghana"},
   design:{logo:"",colors:{background:"#0e0e0e",text:"#f4f4f2",accent:"#ff3b1f",workStart:"#ff3b1f",workMiddle:"#ff8a3d",workEnd:"#f2c7a8",workText:"#0e0e0e",contactBackground:"#c9b4ff",contactText:"#0e0e0e"},fonts:{heading:"Anton",body:"Archivo",headingCase:"UPPERCASE",headingSize:"Medium",bodySize:"Medium"},scrollingTitles:true},
   layout:{nav:[],
     sections:{route:true,services:true,work:true,releases:true,roster:true,hhc:true,partner:true,contact:true},
@@ -370,7 +431,7 @@ function render(){
    if(wa)x+=`<a href="https://wa.me/${wa}" target="_blank" rel="noopener">WhatsApp: +${esc(wa)} ↗</a>`;
    const so=linkRow(c.socials);if(so)x+=`<div class="links socials">${so}</div>`;
    $('c-extra').innerHTML=x;$('c-extra').style.display=x?'':'none';}
-  $('c-note').textContent=C.contact.note;$('c-loc').textContent=C.contact.locations;
+  {const n=String(C.contact.note||''),m=n.match(/^(.+?[.!?])\s+(.+)$/s);$('c-head').textContent=m?m[1]:n;$('c-note').textContent=m?m[2]:''}drawPicks();$('c-loc').textContent=C.contact.locations;
   $('c-mailt').textContent=C.contact.email;$('c-mail').href='mailto:'+C.contact.email;
   applyLayout();
 }
@@ -411,7 +472,7 @@ const toC=S=>{
 };
 let SITE=null,PREV=null;
 const assemble=()=>{C=merge(DEFAULT,toC(PREV||SITE));render()};
-SITE={"theme": {"logo": "", "colors": {"background": "#0e0e0e", "text": "#f4f4f2", "accent": "#ff3b1f", "workStart": "#ff3b1f", "workMiddle": "#f5f5f4", "workEnd": "#f9f7f7", "workText": "#0e0e0e", "contactBackground": "#fdfafa", "contactText": "#0e0e0e"}, "fonts": {"heading": "Anton", "body": "Archivo", "headingCase": "UPPERCASE", "headingSize": "Medium", "bodySize": "Medium"}, "scrollingTitles": true}, "header": {"nav": [{"label": "Services", "target": "services"}, {"label": "Work", "target": "work"}, {"label": "Hip-Hop Cabin", "target": "ventures"}, {"label": "Contact", "target": "contact"}]}, "hero": {"image": "", "headline": "A 360 creative company", "intro": "We build and run music careers end to end: A&R, artist development, content, distribution, publishing administration and release campaigns. Take the full 360 or a single service. Either way, you keep full ownership of your music. Based in Lagos and Accra, we work with artists, labels and brands across Africa and the African diaspora.", "showRoute": false, "route": {"start": "LAGOS", "end": "ACCRA", "steps": [{"title": "Paperwork", "detail": "Splits and agreements signed"}, {"title": "Distribution", "detail": "Delivery and metadata"}, {"title": "Pitching", "detail": "DSP and editorial"}, {"title": "Release", "detail": "Day one, both markets"}, {"title": "Marketing", "detail": "PR, content and paid"}]}}, "services": {"show": true, "title": "Services", "items": [{"title": "A&R", "who": "Artists, Labels", "text": "Sound direction, collaborators and song selection, so every release is the right one."}, {"title": "Artist management", "who": "Artists, Labels", "text": "Career direction, team building and day-to-day decisions, for signed and independent acts."}, {"title": "Content production", "who": "Artists, Labels, Brands", "text": "Photo, video and social content for releases and campaigns, from the plan to the final edit."}, {"title": "Distribution", "who": "Artists, Labels", "text": "Delivery to the major stores with clean metadata, so releases go out right the first time."}, {"title": "Publishing administration", "who": "Artists, Labels", "text": "PRO registration and royalty collection, so writers and producers get paid what they earned."}, {"title": "Release management", "who": "Artists, Labels", "text": "Split sheets and agreements cleared, DSP and editorial pitching, and a plan for release day."}, {"title": "PR and marketing", "who": "Artists, Labels, Brands", "text": "Press, paid social and listening sessions. Backed by Hip-Hop Cabin, our own media brand, and long-standing relationships with many of the industry's leading music blogs and social platforms, so campaigns reach the right audience fast."}, {"title": "Events and brand partnerships", "who": "Artists, Labels, Brands", "text": "Project management for concerts, listening sessions and activations in Lagos and Accra, from planning, budgeting and ticketing to the night itself. For brands, we match the right artists to the campaign and run the partnership end to end."}]}, "work": {"show": true, "title": "Selected work", "cards": [{"name": "Napoleon TBFI", "kind": "360 management client", "image": "", "projects": "Managed from debut. Catalogue includes Double XP! (with Zen Univrse) and Take Risk and Prosper.", "did": "Artist development, A&R, Artist management, Release management, Marketing, Distribution, Playlist pitching, Publishing administration", "results": ["Editorial support on Apple Music, Spotify and Audiomack: 10+ playlists, including New Music Friday (Apple Music and Spotify)"]}, {"name": "Tribe Boyz", "kind": "360 management client", "image": "", "projects": "Managed since 2021, across group and solo releases and live shows.", "did": "Artist development, A&R, Artist management, Release management, Playlist pitching, Event management", "results": ["Release management across 30+ singles and projects", "Editorial support on Apple Music and Audiomack", "Debut EP charted in the Apple Music Nigeria Hip-Hop Top 100", "Debut Lagos headline show, 200+ attendance"]}, {"name": "Jeriq", "kind": "Media client, through Hip-Hop Cabin", "image": "", "projects": "HOOD BOY DREAMS 2 (EP, 2026)", "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram", "results": ["Planned and ran an amplification campaign for HOOD BOY DREAMS 2, building online conversation around Jeriq and the EP"]}, {"name": "Shallipopi", "kind": "Media client, through Hip-Hop Cabin", "image": "", "projects": "AURACLE (album, 2025) and ‘Na So’ (single), Plutomania Records", "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram", "results": ["Planned and ran an amplification campaign for ‘Na So’, building online conversation around Shallipopi and the single"]}, {"name": "Hip-Hop Cabin Sessions", "kind": "Media, our own", "image": "", "projects": "Performance series filmed between Lagos and Accra", "did": "Content production", "results": []}], "stats": [{"label": "Working with artists since", "value": "2021"}, {"label": "Artists worked with", "value": "50+"}, {"label": "Editorial playlist placements on Apple Music, Spotify and Audiomack", "value": "20+"}], "projectTitle": "", "projectArtists": [], "eventsTitle": "Events we've worked on", "events": ["Manifest's Manifestivities 2023 and 2024 (Media partner, through Hip-Hop Cabin)", "Make Music Lagos 2025 and 2026 (Media partner, through Hip-Hop Cabin)", "An Evening with Tribe Boyz, with Green Camp (Project management)", "Take Risk and Prosper listening session (Organiser)", "Vobe Yard (Ticketing)", "Nothing Bad Happens on a Friday (Media partner)", "DJ Orxty Live in Accra (Media partner)"], "intro": "A few highlights. We run the full 360 for our management clients, and work with many more artists, labels and brands project by project."}, "ventures": {"show": true, "items": [{"name": "Hip-Hop Cabin", "tag": "Media and editorial platform", "image": "", "about": "Hip-Hop Cabin is an African hip-hop media platform, founded in 2021 and operating between Lagos and Accra. We cover new releases, artists and the wider culture through editorial, social and video content, including Hip-Hop Cabin Sessions, our live performance series. For festivals, tours, labels and artists, we deliver official media partnerships, on-site event coverage and paid release promotion across our X and Instagram.", "partnersTitle": "Official media partner for", "partners": [{"name": "Manifest's Manifestivities", "when": "2023 and 2024 · Accra"}, {"name": "Make Music Lagos", "when": "2025 and 2026 · Lagos"}, {"name": "Black Star Line Festival (Chance the Rapper and Vic Mensa)", "when": "2023 · Accra"}, {"name": "Galaxy Music Awards", "when": "2026 · Lagos"}, {"name": "Palmwine Music Festival", "when": "2024 · Accra"}, {"name": "Nasty C, Ivyson Tour", "when": "2025 · Lagos"}, {"name": "ONErpm, release coverage", "when": "Ongoing"}], "link": "", "socials": [{"platform": "Instagram", "url": "https://www.instagram.com/hiphopcabin"}, {"platform": "X", "url": "https://x.com/hiphopcabin"}]}]}, "contact": {"show": true, "email": "savvyyutemgmt@gmail.com", "note": "Packages are tailored to each project. Start with an inquiry.", "locations": "Lagos, Nigeria · Accra, Ghana", "phone": "", "whatsapp": "", "socials": []}, "seo": {"title": "Savvy Yute | 360 Creative Company, Lagos and Accra", "description": "Savvy Yute is a 360 creative company based in Lagos and Accra, serving Africa and the African diaspora: A&R, artist management, content production, distribution, publishing administration, release management, PR and marketing for artists, labels and brands.", "keywords": "360 creative company, artist management Lagos, artist management Accra, music distribution Nigeria, publishing administration, content production, music PR Ghana, release rollout, Hip-Hop Cabin", "shareImage": "", "favicon": ""}, "releases": {"show": true, "title": "Releases", "intro": "", "items": []}, "roster": {"show": true, "title": "Roster", "intro": "", "items": []}};assemble();
+SITE={"theme": {"logo": "", "colors": {"background": "#0e0e0e", "text": "#f4f4f2", "accent": "#ff3b1f", "workStart": "#ff3b1f", "workMiddle": "#f5f5f4", "workEnd": "#f9f7f7", "workText": "#0e0e0e", "contactBackground": "#fdfafa", "contactText": "#0e0e0e"}, "fonts": {"heading": "Anton", "body": "Archivo", "headingCase": "UPPERCASE", "headingSize": "Medium", "bodySize": "Medium"}, "scrollingTitles": true}, "header": {"nav": [{"label": "Services", "target": "services"}, {"label": "Work", "target": "work"}, {"label": "Hip-Hop Cabin", "target": "ventures"}, {"label": "Contact", "target": "contact"}]}, "hero": {"image": "", "headline": "A 360 creative company", "intro": "We build and run music careers end to end: A&R, artist development, content, distribution, publishing administration and release campaigns. Take the full 360 or a single service. Either way, you keep full ownership of your music. Based in Lagos and Accra, we work with artists, labels and brands across Africa and the African diaspora.", "showRoute": false, "route": {"start": "LAGOS", "end": "ACCRA", "steps": [{"title": "Paperwork", "detail": "Splits and agreements signed"}, {"title": "Distribution", "detail": "Delivery and metadata"}, {"title": "Pitching", "detail": "DSP and editorial"}, {"title": "Release", "detail": "Day one, both markets"}, {"title": "Marketing", "detail": "PR, content and paid"}]}}, "services": {"show": true, "title": "Services", "items": [{"title": "A&R", "who": "Artists, Labels", "text": "Sound direction, collaborators and song selection, so every release is the right one."}, {"title": "Artist management", "who": "Artists, Labels", "text": "Career direction, team building and day-to-day decisions, for signed and independent acts."}, {"title": "Content production", "who": "Artists, Labels, Brands", "text": "Photo, video and social content for releases and campaigns, from the plan to the final edit."}, {"title": "Distribution", "who": "Artists, Labels", "text": "Delivery to the major stores with clean metadata, so releases go out right the first time."}, {"title": "Publishing administration", "who": "Artists, Labels", "text": "PRO registration and royalty collection, so writers and producers get paid what they earned."}, {"title": "Release management", "who": "Artists, Labels", "text": "Split sheets and agreements cleared, DSP and editorial pitching, and a plan for release day."}, {"title": "PR and marketing", "who": "Artists, Labels, Brands", "text": "Press, paid social and listening sessions. Backed by Hip-Hop Cabin, our own media brand, and long-standing relationships with many of the industry's leading music blogs and social platforms, so campaigns reach the right audience fast."}, {"title": "Events and brand partnerships", "who": "Artists, Labels, Brands", "text": "Project management for concerts, listening sessions and activations in Lagos and Accra, from planning, budgeting and ticketing to the night itself. For brands, we match the right artists to the campaign and run the partnership end to end."}]}, "work": {"show": true, "title": "Selected work", "cards": [{"name": "Napoleon TBFI", "kind": "360 management client", "image": "", "projects": "Managed from debut. Catalogue includes Double XP! (with Zen Univrse) and Take Risks and Prosper.", "did": "Artist development, A&R, Artist management, Release management, Marketing, Distribution, Playlist pitching, Publishing administration", "results": ["Editorial support on Apple Music, Spotify and Audiomack: 10+ playlists, including New Music Friday (Apple Music and Spotify)"]}, {"name": "Tribe Boyz", "kind": "360 management client", "image": "", "projects": "Managed since 2021, across group and solo releases and live shows.", "did": "Artist development, A&R, Artist management, Release management, Playlist pitching, Event management", "results": ["Release management across 30+ singles and projects", "Editorial support on Apple Music and Audiomack", "Debut EP charted in the Apple Music Nigeria Hip-Hop Top 100", "Debut Lagos headline show, 200+ attendance"]}, {"name": "Jeriq", "kind": "Media client, through Hip-Hop Cabin", "image": "", "projects": "HOOD BOY DREAMS 2 (EP, 2026)", "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram", "results": ["Planned and ran an amplification campaign for HOOD BOY DREAMS 2, building online conversation around Jeriq and the EP"]}, {"name": "Shallipopi", "kind": "Media client, through Hip-Hop Cabin", "image": "", "projects": "AURACLE (album, 2025) and ‘Na So’ (single, 2025), Plutomania Records / Since 93", "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram", "results": ["Planned and ran an amplification campaign for ‘Na So’, building online conversation around Shallipopi and the single"]}, {"name": "Hip-Hop Cabin Sessions", "kind": "Media, our own", "image": "", "projects": "Performance series filmed between Lagos and Accra", "did": "Content production", "results": []}], "stats": [{"label": "Working with artists since", "value": "2021"}, {"label": "Artists worked with", "value": "50+"}, {"label": "Editorial playlist placements on Apple Music, Spotify and Audiomack", "value": "20+"}], "projectTitle": "", "projectArtists": [], "eventsTitle": "Events we've worked on", "events": ["M.anifest's Manifestivities 2023 and 2024 (Media partner, through Hip-Hop Cabin)", "Make Music Lagos 2025 and 2026 (Media partner, through Hip-Hop Cabin)", "An Evening with Tribe Boyz, with Green Camp (Project management)", "Take Risks and Prosper listening session (Organiser)", "Vobe Yard (Ticketing)", "Nothing Bad Happens on a Friday (Media partner)", "DJ Orxty Live in Accra (Media partner)"], "intro": "A few highlights. We run the full 360 for our management clients, and work with many more artists, labels and brands project by project."}, "ventures": {"show": true, "items": [{"name": "Hip-Hop Cabin", "tag": "Media and editorial platform", "image": "", "about": "Hip-Hop Cabin is an African hip-hop media platform, founded in 2021 and operating between Lagos and Accra. We cover new releases, artists and the wider culture through editorial, social and video content, including Hip-Hop Cabin Sessions, our live performance series. For festivals, tours, labels and artists, we deliver official media partnerships, on-site event coverage and paid release promotion across our X and Instagram.", "partnersTitle": "Official media partner for", "partners": [{"name": "M.anifest's Manifestivities", "when": "2023 and 2024 · Accra"}, {"name": "Make Music Lagos", "when": "2025 and 2026 · Lagos"}, {"name": "Black Star Line Festival (Chance the Rapper and Vic Mensa)", "when": "2023 · Accra"}, {"name": "Galaxy Music Awards", "when": "2026 · Lagos"}, {"name": "Palmwine Music Festival", "when": "2024 · Accra"}, {"name": "Nasty C, Ivyson Tour", "when": "2025 · Lagos"}, {"name": "ONErpm, release coverage", "when": "Ongoing"}], "link": "", "socials": [{"platform": "Instagram", "url": "https://www.instagram.com/hiphopcabin"}, {"platform": "X", "url": "https://x.com/hiphopcabin"}]}]}, "contact": {"show": true, "email": "savvyyutemgmt@gmail.com", "note": "Packages are tailored to each project. Start with an inquiry: pick what you need and we'll build around it.", "locations": "Lagos, Nigeria · Accra, Ghana", "phone": "", "whatsapp": "", "socials": []}, "seo": {"title": "Savvy Yute | 360 Creative Company, Lagos and Accra", "description": "Savvy Yute is a 360 creative company based in Lagos and Accra, serving Africa and the African diaspora: A&R, artist management, content production, distribution, publishing administration, release management, PR and marketing for artists, labels and brands.", "keywords": "360 creative company, artist management Lagos, artist management Accra, music distribution Nigeria, publishing administration, content production, music PR Ghana, release rollout, Hip-Hop Cabin", "shareImage": "", "favicon": ""}, "releases": {"show": true, "title": "Releases", "intro": "", "items": []}, "roster": {"show": true, "title": "Roster", "intro": "", "items": []}};assemble();
 if(location.protocol!=='file:')fetch('content/site.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j){SITE=j;assemble()}}).catch(()=>{});
 
 }
