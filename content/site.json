@@ -191,7 +191,17 @@
         "did": "Content production",
         "results": [],
         "cover": "images/uploads/cabin-sessions.jpg",
-        "coverAlt": "Cabin Sessions neon logo"
+        "coverAlt": "Cabin Sessions neon logo",
+        "socials": [
+          {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/ourcabinsessions"
+          },
+          {
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/@ourcabinsessions"
+          }
+        ]
       }
     ],
     "stats": [
@@ -295,6 +305,10 @@
           {
             "platform": "X",
             "url": "https://x.com/hiphopcabin"
+          },
+          {
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/@hiphopcabin"
           }
         ],
         "feature": {
