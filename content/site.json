@@ -221,7 +221,7 @@
       "Vobe Yard (Ticketing)",
       "Nothing Bad Happens on a Friday (Media partner)",
       "DJ Orxty Live in Accra (Media partner)",
-      "Essuman's Higher Ground Concert 2026 (Media accreditation)",
+      "Essumann's Higher Ground Concert 2026 (Media accreditation)",
       "AratheJay's Nimo Live 2026 (Media accreditation)",
       "Kojo Blak's Blak Rave, Accra 2026 (Media accreditation)",
       "Teens Rave, Accra 2026 (Media accreditation)",
@@ -262,6 +262,26 @@
           {
             "name": "Nasty C, Ivyson Tour",
             "when": "2025 · Lagos · Media accreditation"
+          },
+          {
+            "name": "Essumann's Higher Ground Concert",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "AratheJay's Nimo Live",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "Kojo Blak's Blak Rave",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "Teens Rave",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "ODUMODUBLVCK's Rise of the Machine",
+            "when": "2026 · Abuja · Media accreditation"
           },
           {
             "name": "ONErpm, release coverage",
