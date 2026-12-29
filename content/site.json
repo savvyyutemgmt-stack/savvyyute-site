@@ -214,8 +214,8 @@
     "projectArtists": [],
     "eventsTitle": "Events we've worked on",
     "events": [
-      "M.anifest's Manifestivities 2023 and 2024 (Media partner, through Hip-Hop Cabin)",
-      "Make Music Lagos 2025 and 2026 (Media partner, through Hip-Hop Cabin)",
+      "M.anifest's Manifestivities 2023 and 2024 (Media accreditation, through Hip-Hop Cabin)",
+      "Make Music Lagos 2025 and 2026 (Official media partner, through Hip-Hop Cabin)",
       "An Evening with Tribe Boyz, with Green Camp (Project management)",
       "Take Risks and Prosper listening session (Organiser)",
       "Vobe Yard (Ticketing)",
@@ -223,6 +223,7 @@
       "DJ Orxty Live in Accra (Media partner)",
       "Essuman's Higher Ground Concert 2026 (Media accreditation)",
       "AratheJay's Nimo Live 2026 (Media accreditation)",
+      "Kojo Blak's Blak Rave, Accra 2026 (Media accreditation)",
       "Teens Rave, Accra 2026 (Media accreditation)",
       "ODUMODUBLVCK's Rise of the Machine, Abuja (Media accreditation)"
     ],
@@ -236,31 +237,31 @@
         "tag": "Media and editorial platform",
         "image": "",
         "about": "Hip-Hop Cabin is an African hip-hop media platform, founded in 2020 and operating between Lagos and Accra. We cover new releases, artists and the wider culture through editorial, social and video content, including Hip-Hop Cabin Sessions, our live performance series. For festivals, tours, labels and artists, we deliver official media partnerships, on-site event coverage and paid release promotion across our X and Instagram.",
-        "partnersTitle": "Official media partner for",
+        "partnersTitle": "Media partnerships and accreditation",
         "partners": [
           {
-            "name": "M.anifest's Manifestivities",
-            "when": "2023 and 2024 · Accra"
+            "name": "Make Music Lagos",
+            "when": "2025 and 2026 · Lagos · Official media partner"
           },
           {
-            "name": "Make Music Lagos",
-            "when": "2025 and 2026 · Lagos"
+            "name": "M.anifest's Manifestivities",
+            "when": "2023 and 2024 · Accra · Media accreditation"
           },
           {
             "name": "Black Star Line Festival (Chance the Rapper and Vic Mensa)",
-            "when": "2023 · Accra"
+            "when": "2023 · Accra · Media accreditation"
           },
           {
             "name": "Galaxy Music Awards",
-            "when": "2026 · Lagos"
+            "when": "2026 · Lagos · Media accreditation"
           },
           {
             "name": "Palmwine Music Festival",
-            "when": "2024 · Accra"
+            "when": "2024 · Accra · Media accreditation"
           },
           {
             "name": "Nasty C, Ivyson Tour",
-            "when": "2025 · Lagos"
+            "when": "2025 · Lagos · Media accreditation"
           },
           {
             "name": "ONErpm, release coverage",
