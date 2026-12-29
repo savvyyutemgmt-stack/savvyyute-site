@@ -1,16 +1,11 @@
-# Savvy Yute Management website
+# Savvy Yute website
 
-Live: https://savvyyute.netlify.app
-Admin: https://savvyyute.netlify.app/admin/
+Live: https://savvyyute.com
+Test site: https://staging--savvyyute.netlify.app (branch `staging`, Netlify login required)
 
-- Page text and design settings live in `content/site.json`, edited through the admin panel (Decap CMS) with a live preview.
-- Edits are saved as drafts with a Netlify preview link; "Publish" puts them live.
-- `index.html` holds the design and renders whatever is in `content.json`.
+- `content/site.json` holds all the text.
+- `tools/template.html` holds the design, form and shared parts of every page.
+- `python3 tools/build.py` combines them into `index.html`, `work.html` and `hip-hop-cabin.html`. Run it after every edit, and don't edit those three pages by hand.
+- `netlify/functions/inquiry.mjs` emails the contact form through Resend.
 
-## What the admin panel controls
-- **Design:** logo, all colours, heading and body fonts, heading case and size, body text size, scrolling titles on/off
-- **Layout:** menu links, show/hide each section, section titles, the release route graphic
-- **Content:** SEO, hero, services, work cards (with optional photos), figures, artists, events, Hip Hop Cabin, partner label, contact
-
-## After editing the text
-Run `python3 tools/build.py`. It copies `content/site.json` into `index.html` so the page is complete on first paint.
+Changes go to `staging` first. Merging `staging` into `main` publishes them.
