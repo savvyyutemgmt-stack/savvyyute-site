@@ -8,7 +8,7 @@ import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = 'https://savvyyute.com'
+SITE = 'https://www.savvyyute.com'
 PAGES = {'home': ('index.html', '/'), 'work': ('work.html', '/work'), 'hip-hop-cabin': ('hip-hop-cabin.html', '/hip-hop-cabin')}
 COLOURS = {'--bg': 'background', '--ink': 'text', '--red': 'accent', '--w1': 'workStart', '--w2': 'workMiddle',
            '--w3': 'workEnd', '--wink': 'workText', '--ask': 'contactBackground', '--askink': 'contactText'}
@@ -85,6 +85,7 @@ def card(w):
     listen = ''.join(
         f'<a class="listen" href="{https(w[k])}" target="_blank" rel="noopener" aria-label="Listen to {esc(w["name"])} on {n}">Listen on {n} ↗</a>'
         for k, n in (('listen', 'Apple Music'), ('spotify', 'Spotify')) if w.get(k))
+    listen += join(w.get('socials', []), lambda s: f'<a class="listen" href="{https(s["url"])}" target="_blank" rel="noopener" aria-label="{esc(w["name"])} on {esc(s["platform"])}">{esc(s["platform"])} ↗</a>')
     return (f'<article class="card"><div class="cover art">{cover}</div><span class="kind">{esc(w["kind"])}</span>'
             f'<div class="who"><h3>{esc(w["name"])}</h3><p class="proj">{esc(w["projects"])}</p></div>'
             + (f'<div class="did">{did}</div>' if did else '') + (f'<ul class="res">{res}</ul>' if res else '')
@@ -108,7 +109,7 @@ def work(d, page):
 def cabin(d, page):
     v = d['ventures']['items'][0]
     tag = 'h2' if page == 'home' else 'h1'
-    social = join(v['socials'], lambda s: f'<a href="{https(s["url"])}" target="_blank" rel="noopener">{esc(s["platform"])} @{esc(s["url"].rstrip("/").split("/")[-1])} ↗</a>')
+    social = join(v['socials'], lambda s: f'<a href="{https(s["url"])}" target="_blank" rel="noopener">{esc(s["platform"])} @{esc(s["url"].rstrip("/").split("/")[-1].lstrip("@"))} ↗</a>')
     left = (f'<div><{tag}>{esc(v["name"])}</{tag}><span class="vtag">{esc(v["tag"])}</span><p class="lead">{esc(v["about"])}</p>'
             f'<div class="links vsoc">{social}</div>')
     if page == 'home':

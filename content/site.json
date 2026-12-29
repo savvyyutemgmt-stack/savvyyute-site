@@ -191,7 +191,21 @@
         "did": "Content production",
         "results": [],
         "cover": "images/uploads/cabin-sessions.jpg",
-        "coverAlt": "Cabin Sessions neon logo"
+        "coverAlt": "Cabin Sessions neon logo",
+        "socials": [
+          {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/ourcabinsessions"
+          },
+          {
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/@ourcabinsessions"
+          },
+          {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/@hiphopcabin"
+          }
+        ]
       }
     ],
     "stats": [
@@ -295,6 +309,10 @@
           {
             "platform": "X",
             "url": "https://x.com/hiphopcabin"
+          },
+          {
+            "platform": "TikTok",
+            "url": "https://www.tiktok.com/@hiphopcabin"
           }
         ],
         "feature": {
@@ -312,7 +330,12 @@
     "locations": "Lagos, Nigeria · Accra, Ghana",
     "phone": "",
     "whatsapp": "",
-    "socials": []
+    "socials": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/savvy_yute"
+      }
+    ]
   },
   "seo": {
     "pages": {

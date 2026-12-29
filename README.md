@@ -1,6 +1,6 @@
 # Savvy Yute website
 
-Live: https://savvyyute.com
+Live: https://www.savvyyute.com
 Test site: https://staging--savvyyute.netlify.app (branch `staging`, Netlify login required)
 
 - `content/site.json` holds all the text.
