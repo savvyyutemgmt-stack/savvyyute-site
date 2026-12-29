@@ -44,7 +44,7 @@
   "hero": {
     "image": "",
     "headline": "A 360 creative company",
-    "intro": "We build and run music careers end to end: A&R, artist development, content, distribution, publishing administration and release campaigns. Take the full 360 or a single service. Either way, you keep full ownership of your music. Based in Lagos and Accra, we work with artists, labels and brands across Africa and the African diaspora.",
+    "intro": "We work side by side with artists, labels and brands to grow music careers, from A&R, artist development and content to distribution, publishing administration and release campaigns. Come to us for the full 360 or a single service. Either way, you keep full ownership of your music. We're based in Lagos and Accra, and work across Africa and the African diaspora.",
     "showRoute": false,
     "route": {
       "start": "LAGOS",
@@ -227,7 +227,7 @@
       "Teens Rave, Accra 2026 (Media accreditation)",
       "ODUMODUBLVCK's Rise of the Machine, Abuja (Media accreditation)"
     ],
-    "intro": "A few highlights. We run the full 360 for our management clients, and work with many more artists, labels and brands project by project."
+    "intro": "A few highlights. We partner with our management clients on the full 360, and team up with many more artists, labels and brands project by project."
   },
   "ventures": {
     "show": true,
