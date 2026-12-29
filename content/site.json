@@ -44,7 +44,7 @@
   "hero": {
     "image": "",
     "headline": "A 360 creative company",
-    "intro": "We work side by side with artists, labels and brands to grow music careers, from A&R, artist development and content to distribution, publishing administration and release campaigns. Come to us for the full 360 or a single service. Either way, you keep full ownership of your music. We're based in Lagos and Accra, and work across Africa and the African diaspora.",
+    "intro": "We work side by side with artists, labels and brands to grow music careers, from artist management, A&R and artist development to content, distribution, publishing administration and release campaigns. Come to us for the full 360 or a single service. Either way, you keep full ownership of your music. We're based in Lagos and Accra, and work across Africa and the African diaspora.",
     "showRoute": false,
     "route": {
       "start": "LAGOS",
@@ -315,11 +315,23 @@
     "socials": []
   },
   "seo": {
-    "title": "Savvy Yute | 360 Creative Company, Lagos and Accra",
-    "description": "Savvy Yute is a 360 creative company based in Lagos and Accra, serving Africa and the African diaspora: A&R, artist management, content production, distribution, publishing administration, release management, PR and marketing for artists, labels and brands.",
-    "keywords": "360 creative company, artist management Lagos, artist management Accra, music distribution Nigeria, publishing administration, content production, music PR Ghana, release rollout, Hip-Hop Cabin",
-    "shareImage": "",
-    "favicon": ""
+    "pages": {
+      "home": {
+        "title": "Savvy Yute | Artist Management and Music Services, Lagos and Accra",
+        "description": "Savvy Yute works with artists, labels and brands from Lagos and Accra: artist management, A&R, content, distribution, publishing administration, release campaigns and PR.",
+        "image": "images/share.png"
+      },
+      "work": {
+        "title": "Selected Work: Artist Management and Release Campaigns | Savvy Yute",
+        "description": "Artist management for Napoleon TBFI and Tribe Boyz, release promotion for Jeriq and Shallipopi through Hip-Hop Cabin, and events across Lagos, Accra and Abuja.",
+        "image": "images/share.png"
+      },
+      "hip-hop-cabin": {
+        "title": "Hip-Hop Cabin | African Hip-Hop Media Platform, Lagos and Accra",
+        "description": "Hip-Hop Cabin is an African hip-hop media platform founded in 2020, covering releases, artists and events. ONErpm media partner since 2024. Part of Savvy Yute.",
+        "image": "images/share-hip-hop-cabin.png"
+      }
+    }
   },
   "releases": {
     "show": true,
