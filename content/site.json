@@ -44,7 +44,7 @@
   "hero": {
     "image": "",
     "headline": "A 360 creative company",
-    "intro": "We build and run music careers end to end: A&R, artist development, content, distribution, publishing administration and release campaigns. Take the full 360 or a single service. Either way, you keep full ownership of your music. Based in Lagos and Accra, we work with artists, labels and brands across Africa and the African diaspora.",
+    "intro": "We work side by side with artists, labels and brands to grow music careers, from A&R, artist development and content to distribution, publishing administration and release campaigns. Come to us for the full 360 or a single service. Either way, you keep full ownership of your music. We're based in Lagos and Accra, and work across Africa and the African diaspora.",
     "showRoute": false,
     "route": {
       "start": "LAGOS",
@@ -127,24 +127,32 @@
         "name": "Napoleon TBFI",
         "kind": "360 management client",
         "image": "",
-        "projects": "Managed from debut. Catalogue includes Double XP! (with Zen Univrse) and Take Risk and Prosper.",
+        "projects": "Managed from debut. Catalogue includes Double XP! (with Zen Univrse) and Take Risks and Prosper.",
         "did": "Artist development, A&R, Artist management, Release management, Marketing, Distribution, Playlist pitching, Publishing administration",
         "results": [
           "Editorial support on Apple Music, Spotify and Audiomack: 10+ playlists, including New Music Friday (Apple Music and Spotify)"
-        ]
+        ],
+        "cover": "images/uploads/napoleon-cover.jpg",
+        "coverAlt": "Take Risks and Prosper cover art",
+        "listen": "https://music.apple.com/ng/album/take-risks-and-prosper/6780527323",
+        "spotify": "https://open.spotify.com/album/0VkxkZMbjH8NrSLllbFUN7"
       },
       {
         "name": "Tribe Boyz",
-        "kind": "360 management client",
+        "kind": "Partner label, 360 management",
         "image": "",
         "projects": "Managed since 2021, across group and solo releases and live shows.",
         "did": "Artist development, A&R, Artist management, Release management, Playlist pitching, Event management",
         "results": [
-          "Release management across 30+ singles and projects",
+          "Release management across 50+ singles and projects",
           "Editorial support on Apple Music and Audiomack",
-          "Debut EP charted in the Apple Music Nigeria Hip-Hop Top 100",
+          "Debut EP, Trappin in Lasgidi (2022), charted in the Apple Music Nigeria Hip-Hop Top 100",
           "Debut Lagos headline show, 200+ attendance"
-        ]
+        ],
+        "cover": "images/uploads/tribe-boyz-cover.jpg",
+        "coverAlt": "Trappin in Lasgidi cover art, showing the five Tribe Boyz members",
+        "listen": "https://music.apple.com/ng/album/trappin-in-lasgidi-ep/1599483345",
+        "spotify": "https://open.spotify.com/album/7BsdnKTNesQVsEIig0HZEv"
       },
       {
         "name": "Jeriq",
@@ -154,17 +162,26 @@
         "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram",
         "results": [
           "Planned and ran an amplification campaign for HOOD BOY DREAMS 2, building online conversation around Jeriq and the EP"
-        ]
+        ],
+        "cover": "images/uploads/jeriq-cover.jpg",
+        "coverAlt": "Jeriq on the HOOD BOY DREAMS 2 cover",
+        "listen": "https://music.apple.com/ng/album/hood-boy-dreams-2-ep/1885537275",
+        "spotify": "https://open.spotify.com/album/5fMGQzPbvDkF8gQTMgGZfg"
       },
       {
         "name": "Shallipopi",
         "kind": "Media client, through Hip-Hop Cabin",
         "image": "",
-        "projects": "AURACLE (album, 2025) and ‘Na So’ (single), Plutomania Records",
+        "projects": "AURACLE (album, 2025) and ‘Na So’ (single, 2025), Plutomania Records",
         "did": "Amplification campaign, Paid social promotion, Sponsored posts on X and Instagram",
         "results": [
-          "Planned and ran an amplification campaign for ‘Na So’, building online conversation around Shallipopi and the single"
-        ]
+          "Planned and ran an amplification campaign for ‘Na So’, building online conversation around Shallipopi and the single",
+          "AURACLE debuted at #1 on Apple Music, as reported by OkayAfrica"
+        ],
+        "cover": "images/uploads/auracle-cover.jpg",
+        "coverAlt": "Shallipopi on the AURACLE cover",
+        "listen": "https://music.apple.com/ng/album/auracle/1853065192",
+        "spotify": "https://open.spotify.com/album/2zRkv0mDlxuIb7ZnQRwNF7"
       },
       {
         "name": "Hip-Hop Cabin Sessions",
@@ -181,7 +198,11 @@
         "value": "2021"
       },
       {
-        "label": "Artists worked with",
+        "label": "Artists worked with at Savvy Yute",
+        "value": "10+"
+      },
+      {
+        "label": "Artists worked with through Hip-Hop Cabin",
         "value": "50+"
       },
       {
@@ -193,15 +214,20 @@
     "projectArtists": [],
     "eventsTitle": "Events we've worked on",
     "events": [
-      "Manifest's Manifestivities 2023 and 2024 (Media partner, through Hip-Hop Cabin)",
-      "Make Music Lagos 2025 and 2026 (Media partner, through Hip-Hop Cabin)",
+      "M.anifest's Manifestivities 2023 and 2024 (Media accreditation, through Hip-Hop Cabin)",
+      "Make Music Lagos 2025 and 2026 (Official media partner, through Hip-Hop Cabin)",
       "An Evening with Tribe Boyz, with Green Camp (Project management)",
-      "Take Risk and Prosper listening session (Organiser)",
+      "Take Risks and Prosper listening session (Organiser)",
       "Vobe Yard (Ticketing)",
       "Nothing Bad Happens on a Friday (Media partner)",
-      "DJ Orxty Live in Accra (Media partner)"
+      "DJ Orxty Live in Accra (Media partner)",
+      "Essumann's Higher Ground Concert 2026 (Media accreditation)",
+      "AratheJay's Nimo Live 2026 (Media accreditation)",
+      "Kojo Blak's Blak Rave, Accra 2026 (Media accreditation)",
+      "Teens Rave, Accra 2026 (Media accreditation)",
+      "ODUMODUBLVCK's Rise of the Machine, Abuja (Media accreditation)"
     ],
-    "intro": "A few highlights. We run the full 360 for our management clients, and work with many more artists, labels and brands project by project."
+    "intro": "A few highlights. We partner with our management clients on the full 360, and team up with many more artists, labels and brands project by project."
   },
   "ventures": {
     "show": true,
@@ -209,37 +235,53 @@
       {
         "name": "Hip-Hop Cabin",
         "tag": "Media and editorial platform",
-        "image": "",
-        "about": "Hip-Hop Cabin is an African hip-hop media platform, founded in 2021 and operating between Lagos and Accra. We cover new releases, artists and the wider culture through editorial, social and video content, including Hip-Hop Cabin Sessions, our live performance series. For festivals, tours, labels and artists, we deliver official media partnerships, on-site event coverage and paid release promotion across our X and Instagram.",
-        "partnersTitle": "Official media partner for",
+        "image": "images/uploads/cabin-sessions.jpg",
+        "about": "Hip-Hop Cabin is an African hip-hop media platform, founded in 2020 and operating between Lagos and Accra. We cover new releases, artists and the wider culture through editorial, social and video content, including Hip-Hop Cabin Sessions, our live performance series. For festivals, tours, labels and artists, we deliver official media partnerships, on-site event coverage and paid release promotion across our X and Instagram.",
+        "partnersTitle": "Media partnerships and accreditation",
         "partners": [
           {
-            "name": "Manifest's Manifestivities",
-            "when": "2023 and 2024 · Accra"
+            "name": "Make Music Lagos",
+            "when": "2025 and 2026 · Lagos · Official media partner"
           },
           {
-            "name": "Make Music Lagos",
-            "when": "2025 and 2026 · Lagos"
+            "name": "M.anifest's Manifestivities",
+            "when": "2023 and 2024 · Accra · Media accreditation"
           },
           {
             "name": "Black Star Line Festival (Chance the Rapper and Vic Mensa)",
-            "when": "2023 · Accra"
+            "when": "2023 · Accra · Media accreditation"
           },
           {
             "name": "Galaxy Music Awards",
-            "when": "2026 · Lagos"
+            "when": "2026 · Lagos · Media accreditation"
           },
           {
             "name": "Palmwine Music Festival",
-            "when": "2024 · Accra"
+            "when": "2024 · Accra · Media accreditation"
           },
           {
             "name": "Nasty C, Ivyson Tour",
-            "when": "2025 · Lagos"
+            "when": "2025 · Lagos · Media accreditation"
           },
           {
-            "name": "ONErpm, release coverage",
-            "when": "Ongoing"
+            "name": "Essumann's Higher Ground Concert",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "AratheJay's Nimo Live",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "Kojo Blak's Blak Rave",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "Teens Rave",
+            "when": "2026 · Accra · Media accreditation"
+          },
+          {
+            "name": "ODUMODUBLVCK's Rise of the Machine",
+            "when": "2026 · Abuja · Media accreditation"
           }
         ],
         "link": "",
@@ -252,14 +294,20 @@
             "platform": "X",
             "url": "https://x.com/hiphopcabin"
           }
-        ]
+        ],
+        "feature": {
+          "label": "Media partner since 2024",
+          "name": "ONErpm",
+          "text": "Every month we get early access to new releases across ONErpm's roster, with exclusive listens and press assets for our coverage."
+        },
+        "imageAlt": "Hip-Hop Cabin Sessions neon logo"
       }
     ]
   },
   "contact": {
     "show": true,
-    "email": "savvyyutemgmt@gmail.com",
-    "note": "Packages are tailored to each project. Start with an inquiry.",
+    "email": "howfar@savvyyute.com",
+    "note": "Packages are tailored to each project. Start with an inquiry: pick what you need and we'll build around it. Vendor costs are passed on at the exact price.",
     "locations": "Lagos, Nigeria · Accra, Ghana",
     "phone": "",
     "whatsapp": "",
