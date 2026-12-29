@@ -312,7 +312,12 @@
     "locations": "Lagos, Nigeria · Accra, Ghana",
     "phone": "",
     "whatsapp": "",
-    "socials": []
+    "socials": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/savvy_yute"
+      }
+    ]
   },
   "seo": {
     "pages": {
