@@ -35,7 +35,7 @@ export default async (req) => {
       method: 'POST',
       headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
       body: JSON.stringify({
-        from: Netlify.env.get('INQUIRY_FROM') || 'Savvy Yute website <website@savvyyute.com>',
+        from: Netlify.env.get('INQUIRY_FROM') || 'Savvy Yute <howfar@savvyyute.com>',
         to: [Netlify.env.get('INQUIRY_TO') || 'savvyyutemgmt@gmail.com'],
         reply_to: email,
         subject: `Inquiry: ${who}${what}`,
