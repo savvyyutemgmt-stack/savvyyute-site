@@ -8,7 +8,7 @@ import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = 'https://savvyyute.com'
+SITE = 'https://www.savvyyute.com'
 PAGES = {'home': ('index.html', '/'), 'work': ('work.html', '/work'), 'hip-hop-cabin': ('hip-hop-cabin.html', '/hip-hop-cabin')}
 COLOURS = {'--bg': 'background', '--ink': 'text', '--red': 'accent', '--w1': 'workStart', '--w2': 'workMiddle',
            '--w3': 'workEnd', '--wink': 'workText', '--ask': 'contactBackground', '--askink': 'contactText'}
