@@ -282,10 +282,6 @@
           {
             "name": "ODUMODUBLVCK's Rise of the Machine",
             "when": "2026 · Abuja · Media accreditation"
-          },
-          {
-            "name": "ONErpm, release coverage",
-            "when": "Ongoing"
           }
         ],
         "link": "",
@@ -298,7 +294,12 @@
             "platform": "X",
             "url": "https://x.com/hiphopcabin"
           }
-        ]
+        ],
+        "feature": {
+          "label": "Ongoing partnership",
+          "name": "ONErpm",
+          "text": "Release coverage on Hip-Hop Cabin for ONErpm, the global music distribution company."
+        }
       }
     ]
   },
