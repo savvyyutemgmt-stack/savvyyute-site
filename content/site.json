@@ -189,7 +189,9 @@
         "image": "",
         "projects": "Performance series filmed between Lagos and Accra",
         "did": "Content production",
-        "results": []
+        "results": [],
+        "cover": "images/uploads/cabin-sessions.jpg",
+        "coverAlt": "Cabin Sessions neon logo"
       }
     ],
     "stats": [
@@ -235,7 +237,7 @@
       {
         "name": "Hip-Hop Cabin",
         "tag": "Media and editorial platform",
-        "image": "images/uploads/cabin-sessions.jpg",
+        "image": "",
         "about": "Hip-Hop Cabin is an African hip-hop media platform, founded in 2020 and operating between Lagos and Accra. We cover new releases, artists and the wider culture through editorial, social and video content, including Hip-Hop Cabin Sessions, our live performance series. For festivals, tours, labels and artists, we deliver official media partnerships, on-site event coverage and paid release promotion across our X and Instagram.",
         "partnersTitle": "Media partnerships and accreditation",
         "partners": [
@@ -299,8 +301,7 @@
           "label": "Media partner since 2024",
           "name": "ONErpm",
           "text": "Every month we get early access to new releases across ONErpm's roster, with exclusive listens and press assets for our coverage."
-        },
-        "imageAlt": "Hip-Hop Cabin Sessions neon logo"
+        }
       }
     ]
   },
